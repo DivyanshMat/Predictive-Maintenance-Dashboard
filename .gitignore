@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.streamlit/secrets.toml
+data/*.csv
+artifacts/*.csv
+artifacts/*.json
+
