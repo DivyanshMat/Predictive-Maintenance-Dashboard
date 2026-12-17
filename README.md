@@ -57,12 +57,6 @@ flowchart LR
   E --> B[Power BI-ready CSV]
 ```
 
-## Portfolio copy
-
-**Resume:** Built an end-to-end predictive-maintenance analytics dashboard using the UCI AI4I dataset; compared a class-weighted Random Forest with a prior baseline, evaluated failure classification using recall and PR-AUC, and surfaced risk, sensor context, and transparent downtime scenarios in Streamlit.
-
-**LinkedIn:** I built a predictive-maintenance dashboard that helps operations teams explore equipment failure risk and sensor patterns. The project combines reproducible data preparation, an imbalanced-class evaluation, explainability, and an assumption-based downtime scenario. I used UCI’s synthetic AI4I dataset, so the results are a portfolio demonstration rather than a real-world forecast.
-
 ## Limitations and next steps
 
 - No timestamps, maintenance history, verified equipment outcomes, or operational cost data.
